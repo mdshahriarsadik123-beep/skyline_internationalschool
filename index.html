@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>skyline । Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22></text></svg>">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo-section">
+                    <div class="school-info">
+                        
+                        <!-- <img src="Screenshot 2026-01-31 140140.png" alt="" style="width: 90px; border-radius: 50%;"> -->
+                        <h1 class="school-name" data-key="schoolName">SkyLine International School</h1>
+                        <!-- <p class="school-motto" data-key="schoolMotto">Education for Global Excellence</p> -->
+                    </div>
+                </div>
+                
+                <div class="header-actions">
+                    <div class="language-switcher">
+                        <button id="langToggle" class="lang-btn active" data-lang="en">English</button>
+                        <button id="langToggleBn" class="lang-btn" data-lang="bn">বাংলা</button>
+                    </div>
+                    
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <nav class="navbar" id="navbar">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active" data-key="navHome"><i class="fas fa-home"></i> <span>Home</span></a></li>
+                    <li><a href="#about" class="nav-link" data-key="navAbout"><i class="fas fa-info-circle"></i> <span>About Us</span></a></li>
+                    <li><a href="#academics" class="nav-link" data-key="navAcademics"><i class="fas fa-graduation-cap"></i> <span>Academics</span></a></li>
+                    <li><a href="#admissions" class="nav-link" data-key="navAdmissions"><i class="fas fa-file-signature"></i> <span>Admissions</span></a></li>
+                    <li><a href="#teachers" class="nav-link" data-key="navTeachers"><i class="fas fa-chalkboard-teacher"></i> <span>Teachers & Staff</span></a></li>
+                    <li><a href="#gallery" class="nav-link" data-key="navGallery"><i class="fas fa-images"></i> <span>Gallery</span></a></li>
+                    <li><a href="#notices" class="nav-link" data-key="navNotices"><i class="fas fa-bullhorn"></i> <span>Notice Board</span></a></li>
+                    <li><a href="#contact" class="nav-link" data-key="navContact"><i class="fas fa-address-book"></i> <span>Contact Us</span></a></li>
+                    <li><a href="#result" class="nav-link result-portal" data-key="navResult"><i class="fas fa-poll"></i> <span>Student Result Portal</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="page-section active">
+            <div class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h2 class="hero-title" data-key="heroTitle">Welcome to SkyLine International School</h2>
+                        <p class="hero-subtitle" data-key="heroSubtitle">A premier educational institution fostering academic excellence, character development, and global citizenship.</p>
+                        <div class="hero-btns">
+                            <a href="#admissions" class="btn btn-primary" data-key="heroBtnAdmissions">Admissions Open</a>
+                            <a href="#result" class="btn btn-secondary" data-key="heroBtnResult">Check Result</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="image-placeholder">
+                            <!-- <img src="B869-School.jpg" alt="" style="width: 400px;"> -->
+                            <p data-key="heroImageText">School Campus</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="features">
+                <div class="container">
+                    <h2 class="section-title" data-key="featuresTitle">Why Choose SkyLine?</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-globe-americas"></i>
+                            </div>
+                            <h3 data-key="feature1Title">Global Curriculum</h3>
+                            <p data-key="feature1Desc">Internationally recognized curriculum blending local and global perspectives.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <h3 data-key="feature2Title">Qualified Teachers</h3>
+                            <p data-key="feature2Desc">Experienced and dedicated faculty with advanced degrees and training.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-flask"></i>
+                            </div>
+                            <h3 data-key="feature3Title">Modern Facilities</h3>
+                            <p data-key="feature3Desc">State-of-the-art laboratories, library, and sports facilities.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <h3 data-key="feature4Title">Holistic Development</h3>
+                            <p data-key="feature4Desc">Focus on academic, physical, emotional, and social growth.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="page-section">
+            <div class="container">
+                <h2 class="section-title" data-key="aboutTitle">About SkyLine International School</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3 data-key="aboutHistory">Our History</h3>
+                        <p data-key="aboutHistoryText">Founded in 2005, SkyLine International School has grown to become one of the most respected educational institutions in the region. Our commitment to academic excellence and character development has shaped thousands of students into responsible global citizens.</p>
+                        
+                        <h3 data-key="aboutMission">Our Mission</h3>
+                        <p data-key="aboutMissionText">To provide a comprehensive, high-quality education that empowers students to achieve their full potential, become lifelong learners, and contribute positively to society.</p>
+                        
+                        <h3 data-key="aboutVision">Our Vision</h3>
+                        <p data-key="aboutVisionText">To be a leading international school recognized for nurturing innovative thinkers, compassionate leaders, and engaged global citizens.</p>
+                    </div>
+                    <div class="about-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-history"></i>
+                            <p data-key="aboutImageText">School History</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academics Section -->
+        <section id="academics" class="page-section">
+            <div class="container">
+                <h2 class="section-title" data-key="academicsTitle">Academics</h2>
+                <div class="academics-content">
+                    <div class="academic-levels">
+                        <div class="level-card">
+                            <h3><i class="fas fa-baby"></i> <span data-key="levelPreSchool">Pre-School</span></h3>
+                            <p data-key="levelPreSchoolDesc">Early childhood education focusing on play-based learning and social development for ages 3-5.</p>
+                        </div>
+                        <div class="level-card">
+                            <h3><i class="fas fa-child"></i> <span data-key="levelPrimary">Primary School</span></h3>
+                            <p data-key="levelPrimaryDesc">Grades 1-5 with foundational curriculum in core subjects and introduction to arts and sciences.</p>
+                        </div>
+                        <div class="level-card">
+                            <h3><i class="fas fa-user-graduate"></i> <span data-key="levelMiddle">Middle School</span></h3>
+                            <p data-key="levelMiddleDesc">Grades 6-8 with expanded curriculum, critical thinking development, and exploratory courses.</p>
+                        </div>
+                        <div class="level-card">
+                            <h3><i class="fas fa-graduation-cap"></i> <span data-key="levelHigh">High School</span></h3>
+                            <p data-key="levelHighDesc">Grades 9-12 with college-preparatory curriculum, advanced placement, and career guidance.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="curriculum-info">
+                        <h3 data-key="curriculumTitle">Curriculum Overview</h3>
+                        <p data-key="curriculumText">Our curriculum follows international standards while incorporating local cultural context. We offer a balanced program that includes:</p>
+                        <ul>
+                            <li data-key="curriculumItem1">Core subjects: Mathematics, Science, Languages, Social Studies</li>
+                            <li data-key="curriculumItem2">Foreign language options: French, Mandarin, Arabic</li>
+                            <li data-key="curriculumItem3">Arts and creative expression programs</li>
+                            <li data-key="curriculumItem4">Physical education and sports development</li>
+                            <li data-key="curriculumItem5">Technology and digital literacy integration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admissions Section -->
+        <section id="admissions" class="page-section">
+            <div class="container">
+                <h2 class="section-title" data-key="admissionsTitle">Admissions</h2>
+                <div class="admissions-content">
+                    <div class="admission-process">
+                        <h3 data-key="admissionProcessTitle">Admission Process</h3>
+                        <div class="process-steps">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <h4 data-key="step1Title">Inquiry</h4>
+                                <p data-key="step1Desc">Submit an inquiry form online or visit our campus.</p>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <h4 data-key="step2Title">Assessment</h4>
+                                <p data-key="step2Desc">Student assessment and family interview scheduled.</p>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <h4 data-key="step3Title">Documentation</h4>
+                                <p data-key="step3Desc">Submit required documents and previous academic records.</p>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">4</div>
+                                <h4 data-key="step4Title">Enrollment</h4>
+                                <p data-key="step4Desc">Complete registration and fee payment to secure placement.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="admission-requirements">
+                            <h4 data-key="requirementsTitle">Required Documents</h4>
+                            <ul>
+                                <li data-key="reqDoc1">Completed application form</li>
+                                <li data-key="reqDoc2">Birth certificate (original and copy)</li>
+                                <li data-key="reqDoc3">Previous school reports (last 2 years)</li>
+                                <li data-key="reqDoc4">Passport-size photographs (4 copies)</li>
+                                <li data-key="reqDoc5">Medical and immunization records</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="admission-form-section">
+                        <h3 data-key="admissionFormTitle">Admission Inquiry Form</h3>
+                        <form id="admissionForm" class="admission-form">
+                            <div class="form-group">
+                                <label for="studentName" data-key="formStudentName">Student's Full Name *</label>
+                                <input type="text" id="studentName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="grade" data-key="formGrade">Grade Applying For *</label>
+                                <select id="grade" required>
+                                    <option value="" data-key="formSelectGrade">Select Grade</option>
+                                    <option value="pre-school" data-key="formOptionPreSchool">Pre-School</option>
+                                    <option value="1" data-key="formOptionGrade1">Grade 1</option>
+                                    <option value="2" data-key="formOptionGrade2">Grade 2</option>
+                                    <option value="3" data-key="formOptionGrade3">Grade 3</option>
+                                    <option value="4" data-key="formOptionGrade4">Grade 4</option>
+                                    <option value="5" data-key="formOptionGrade5">Grade 5</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="parentName" data-key="formParentName">Parent/Guardian Name *</label>
+                                <input type="text" id="parentName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" data-key="formEmail">Email Address *</label>
+                                <input type="email" id="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" data-key="formPhone">Phone Number *</label>
+                                <input type="tel" id="phone" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary" data-key="formSubmitBtn">Submit Inquiry</button>
+                        </form>
+                        <div id="admissionFormMessage" class="form-message"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Teachers & Staff Section -->
+        <section id="teachers" class="page-section">
+            <div class="container">
+                <h2 class="section-title" data-key="teachersTitle">Teachers & Staff</h2>
+                <p class="section-subtitle" data-key="teachersSubtitle">Meet our dedicated team of educators and support staff committed to student success.</p>
+                
+                <div class="faculty-container">
+                    <div class="faculty-categories">
+                        <button class="faculty-category-btn active" data-category="all" data-key="categoryAll">All</button>
+                        <button class="faculty-category-btn" data-category="administration" data-key="categoryAdmin">Administration</button>
+                        <button class="faculty-category-btn" data-category="teaching" data-key="categoryTeaching">Teaching Faculty</button>
+                        <button class="faculty-category-btn" data-category="support" data-key="categorySupport">Support Staff</button>
+                    </div>
+                    
+                    <div class="faculty-grid">
+                        <!-- Faculty members will be loaded dynamically -->
+                        <div class="empty-state">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                            <h3 data-key="facultyEmptyTitle">Faculty Information</h3>
+                            <p data-key="facultyEmptyText">Faculty profiles will be displayed here. Admin can add teacher and staff information through the management system.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="page-section">
+            <div class="container">
+                <h2 class="section-title" data-key="galleryTitle">School Gallery</h2>
+                <p class="section-subtitle" data-key="gallerySubtitle">Visual highlights from our campus, events, and student activities.</p>
+                
+                <div class="gallery-categories">
+                    <button class="gallery-category-btn active" data-category="all" data-key="galleryCategoryAll">All Photos</button>
+                    <button class="gallery-category-btn" data-category="campus" data-key="galleryCategoryCampus">Campus</button>
+                    <button class="gallery-category-btn" data-category="events" data-key="galleryCategoryEvents">Events</button>
+                    <button class="gallery-category-btn" data-category="sports" data-key="galleryCategorySports">Sports</button>
+                    <button class="gallery-category-btn" data-category="activities" data-key="galleryCategoryActivities">Activities</button>
+                </div>
+                
+                <div class="gallery-grid">
+                    <!-- Gallery images will be loaded dynamically -->
+                    <div class="empty-state">
+                        <i class="fas fa-images"></i>
+                        <h3 data-key="galleryEmptyTitle">Photo Gallery</h3>
+                        <p data-key="galleryEmptyText">School photos will be displayed here. Admin can upload images through the management system.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Notice Board Section -->
+        <section id="notices" class="page-section">
+            <div class="container">
+                <h2 class="section-title" data-key="noticesTitle">Notice Board</h2>
+                <p class="section-subtitle" data-key="noticesSubtitle">Important announcements, events, and updates from the school administration.</p>
+                
+                <div class="notice-board">
+                    <div class="notice-categories">
+                        <div class="notice-category active" data-category="all">
+                            <h3 data-key="noticeCategoryAll">All Notices</h3>
+                        </div>
+                        <div class="notice-category" data-category="academic">
+                            <h3 data-key="noticeCategoryAcademic">Academic</h3>
+                        </div>
+                        <div class="notice-category" data-category="event">
+                            <h3 data-key="noticeCategoryEvent">Events</h3>
+                        </div>
+                        <div class="notice-category" data-category="holiday">
+                            <h3 data-key="noticeCategoryHoliday">Holidays</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="notices-list">
+                        <!-- Notices will be loaded dynamically -->
+                        <div class="empty-state">
+                            <i class="fas fa-bullhorn"></i>
+                            <h3 data-key="noticesEmptyTitle">No Notices Available</h3>
+                            <p data-key="noticesEmptyText">School notices will appear here. Admin can add notices through the management system.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section id="contact" class="page-section">
+            <div class="container">
+                <h2 class="section-title" data-key="contactTitle">Contact Us</h2>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3 data-key="contactInfoTitle">Get in Touch</h3>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4 data-key="contactAddressTitle">Address</h4>
+                                    <p data-key="contactAddress">Kamarpukur Bazar, Saidpukur</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4 data-key="contactPhoneTitle">Phone</h4>
+                                    <p>+880 xxxxxxxxxxx</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4 data-key="contactEmailTitle">Email</h4>
+                                    <p>0000000000000000000000000</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4 data-key="contactHoursTitle">Office Hours</h4>
+                                    <p data-key="contactHours">Sunday-Thursday: 8:00 AM - 4:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="map-placeholder">
+                            <i class="fas fa-map"></i>
+                            <p data-key="mapText">Interactive map will be displayed here</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-section">
+                        <h3 data-key="contactFormTitle">Send us a Message</h3>
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="contactName" data-key="contactFormName">Your Name *</label>
+                                <input type="text" id="contactName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail" data-key="contactFormEmail">Email Address *</label>
+                                <input type="email" id="contactEmail" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactSubject" data-key="contactFormSubject">Subject *</label>
+                                <input type="text" id="contactSubject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactMessage" data-key="contactFormMessage">Message *</label>
+                                <textarea id="contactMessage" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" data-key="contactFormSubmit">Send Message</button>
+                        </form>
+                        <div id="contactFormMessage" class="form-message"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Student Result Portal Section -->
+        <section id="result" class="page-section">
+            <div class="container">
+                <h2 class="section-title" data-key="resultTitle">Student Result Portal</h2>
+                <p class="section-subtitle" data-key="resultSubtitle">Check your academic results securely using your student credentials.</p>
+                
+                <div class="result-portal-container">
+                    <div class="result-instructions">
+                        <h3 data-key="resultInstructionsTitle">How to Check Results</h3>
+                        <ol>
+                            <li data-key="resultStep1">Enter your Student ID or Roll Number</li>
+                            <li data-key="resultStep2">Select your Class/Grade</li>
+                            <li data-key="resultStep3">Click "Check Result" to view your academic performance</li>
+                            <li data-key="resultStep4">Contact the administration office if you face any issues</li>
+                        </ol>
+                        <div class="result-notes">
+                            <p><strong data-key="resultNote1">Note:</strong> <span data-key="resultNote1Text">Results are updated after each examination cycle.</span></p>
+                            <p><strong data-key="resultNote2">Privacy:</strong> <span data-key="resultNote2Text">Your result information is secure and only accessible with proper credentials.</span></p>
+                        </div>
+                    </div>
+                    
+                    <div class="result-checker">
+                        <h3 data-key="resultCheckerTitle">Check Your Result</h3>
+                        <form id="resultForm" class="result-form">
+                            <div class="form-group">
+                                <label for="studentId" data-key="resultFormStudentId">Student ID / Roll Number *</label>
+                                <input type="text" id="studentId" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="studentClass" data-key="resultFormClass">Class *</label>
+                                <select id="studentClass" required>
+                                    <option value="" data-key="resultFormSelectClass">Select Class</option>
+                                    <option value="1" data-key="resultFormClass1">Class 1</option>
+                                    <option value="2" data-key="resultFormClass2">Class 2</option>
+                                    <option value="3" data-key="resultFormClass3">Class 3</option>
+                                    <option value="4" data-key="resultFormClass4">Class 4</option>
+                                    <option value="5" data-key="resultFormClass5">Class 5</option>
+                                    <option value="6" data-key="resultFormClass6">Class 6</option>
+                                    <option value="7" data-key="resultFormClass7">Class 7</option>
+                                    <option value="8" data-key="resultFormClass8">Class 8</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary" data-key="resultFormCheck">Check Result</button>
+                        </form>
+                        
+                        <div class="result-display" id="resultDisplay">
+                            <!-- Result will be displayed here -->
+                            <div class="empty-state">
+                                <i class="fas fa-poll"></i>
+                                <h3 data-key="resultEmptyTitle">No Result Data</h3>
+                                <p data-key="resultEmptyText">Enter your Student ID and Class to check your result. Results are fetched from the secure database.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-logo">SkyLine International School</h3>
+                    <p class="footer-motto" data-key="footerMotto">Excellence in Education Since 2005</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 data-key="footerQuickLinks">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" data-key="navHome">Home</a></li>
+                        <li><a href="#about" data-key="navAbout">About Us</a></li>
+                        <li><a href="#admissions" data-key="navAdmissions">Admissions</a></li>
+                        <li><a href="#result" data-key="navResult">Result Portal</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 data-key="footerResources">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#academics" data-key="navAcademics">Academics</a></li>
+                        <li><a href="#teachers" data-key="navTeachers">Faculty</a></li>
+                        <li><a href="#gallery" data-key="navGallery">Gallery</a></li>
+                        <li><a href="#notices" data-key="navNotices">Notices</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 data-key="footerContact">Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-key="contactAddress">123 Education Road, Dhaka 1212</span></li>
+                        <li><i class="fas fa-phone"></i> +880 1234 567890</li>
+                        <li><i class="fas fa-envelope"></i> info@skylineinternational.edu</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p data-key="footerCopyright">&copy; 2026 SkyLine International School. All rights reserved.</p>
+                <div class="footer-lang-toggle">
+                    <button class="lang-btn-sm" data-lang="en">English</button>
+                    <button class="lang-btn-sm" data-lang="bn">বাংলা</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="script.js"></script>
+    <!-- Optional backend support scripts -->
+    <!-- <script src="firebase-config.js"></script> -->
+    <!-- <script src="telegram-storage.js"></script> -->
+</body>
+</html>
